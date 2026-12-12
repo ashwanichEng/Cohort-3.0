@@ -1,4 +1,4 @@
-# Assignment 2:Pachyteria equestris-Cerambycidae | Insect Store
+# Assignment 2: Gunaforycter | Signature Culinary Creations
 
 ## Concepts practiced
 - CSS Flexbox concepts
@@ -10,10 +10,10 @@
 
 ## Validation and Testing
 - HTML checked using an HTML validator.
-- CSS checked using a CSS validator.
+- CSS checked using an HTML validator.
 
 ## Folder Structure
-- A2_d3_images
+- A2_d2_images
 - index.html
 - style.css
 - README.md
