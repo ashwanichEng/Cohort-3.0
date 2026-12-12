@@ -1,0 +1,270 @@
+*{margin: 0;
+padding: 0;
+box-sizing: border-box;}
+html,body{
+    height: 100%;
+    width  :100%;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+body{ overflow: hidden;}
+main{
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+main::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("As3_design2_images/Shinshei_bg_image.jpg"); 
+background-size: 100% 100%;
+    background-position: center;
+    filter: blur(2px);
+   
+    z-index: -1;
+}
+
+
+nav{
+   
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+   margin: 0 50px;
+}
+
+
+nav .logo img{
+    width: 120px;
+    height: 60px;
+    border-radius: 50%;
+  filter: brightness(0) invert(1);
+}
+
+nav .nav_links{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    
+}
+nav .nav_links a{
+    text-decoration: none;
+    color: white;
+    font-size: 12px;
+    font-weight: 400;
+}
+nav .nav_links i{
+  font-size: 8px;
+
+}
+
+nav .nav_links a:nth-child(1) {
+  position: relative;
+  
+}
+
+nav .nav_links a:nth-child(1)::before {
+  content: "";
+  position: absolute;
+  top: -45px;
+  left: -10px;
+  right: -10px;
+  bottom: -5px;
+  background: rgba(255, 170, 0, 0.18);
+  
+}
+
+.social_icons {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+
+.social_icons i:nth-child(1) {
+  color: #ffffff;
+  font-size: 30px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.social_icons i:nth-child(2),
+.social_icons i:nth-child(3) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border-radius: 6px;
+  background-color: #ffffff;
+  color: #000000; /* Pure black turns 100% transparent with screen blend mode */
+  mix-blend-mode: screen;
+  font-size: 14px;
+  font-style: normal;
+
+}
+
+.hero_section{
+  height: 260px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+  top: 20%;
+  left: 0;
+  font-weight: 500;
+  color: whitesmoke;
+
+}
+
+
+
+.hero-title,
+.vision-title {
+    font-family: "URW Chancery L", "Apple Chancery", cursive;
+}
+
+.hero-title {
+ margin : 12px 0;
+    font-size: 50px;
+      font-weight: 700;
+    letter-spacing: 1px;
+    transform: scale(2.2 , 1.5);
+     word-spacing: 40px;
+}
+
+
+
+.hero_section .left , .right{
+  position: absolute;
+  font-size: 15px;
+  letter-spacing: 2%;
+  transform: scaleX(1.8);
+}
+
+.hero_section .left{
+left: 18%;
+
+}
+
+.hero_section .right{
+right: 18%;
+top: 35%;
+
+}
+
+.hero_section .center_img{
+position: absolute;
+top: -65%;
+left: 26%;
+height: 600px;
+
+}
+
+
+.bottom_div {
+    clip-path: url(#visionCurve);
+}
+
+.bottom_div
+{
+  background-color: rgb(69, 66, 72);
+  height: 280px; width: 100%;
+  padding:  120px;
+  position : absolute;
+  top: 62%;
+  bottom: 0%;
+   color: #ffffff;
+
+}
+
+.vision-title {
+    font-size: 25px;
+    letter-spacing: 3px;
+
+    position: absolute;
+    left : 46%;
+    top: 26%;
+    margin-bottom: 5px;
+}
+
+.divider {
+  margin-top: 15px;
+    width: 100%;
+    height: 50px;
+  
+}
+
+.divider svg {
+    width: 100%;
+    height: 100%;
+    overflow: visible;
+}
+
+.bttm_text{
+
+  width: 75%;
+  left: 12%;
+  height: 120px;
+  position: absolute;
+  justify-content: space-between;
+  top: 50%;
+  display: flex;
+  gap: 80px;
+ 
+  
+}
+
+.bttm_text p{
+   margin : 30px 60px;
+transform: scale(1.2);
+text-align: left;
+font-size: 12px;
+opacity: 0.5;
+letter-spacing: 1%;
+
+
+
+}
+
+
+
+.mint-btn {
+ 
+    z-index: 2;
+    padding: 12px 35px;
+    top: 40%;
+    left: 46%;
+    background: rgb(238, 210, 98);
+position: absolute;
+font-weight: 600;
+  border-radius: 4px;
+  overflow: hidden;
+  border: none;
+}
+
+.mint-btn-curves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.mint-btn-curves path {
+  fill: none;
+  stroke: #1c1710;
+  stroke-width: 3.35;
+  stroke-linecap: butt;
+  opacity: 0.92;
+  
+}
+.mint-btn-curves .taper-curve {
+    fill: #1c1710;
+    stroke: none;
+}
