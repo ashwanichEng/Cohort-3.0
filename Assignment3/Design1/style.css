@@ -1,0 +1,263 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  width: 100%;
+  height: 100%;
+}
+
+.nav_bar {
+  width: 100%;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 80px;
+}
+.nav_bar .logo img {
+  width: 100px;
+  height: 50px;
+}
+
+.nav_bar .nav-links {
+  display: inline-flex;
+  gap: 50px;
+}
+
+.nav_bar .nav-links a {
+  text-decoration: none;
+  color: white;
+  font-size: 17px;
+  font-weight: 400;
+}
+.nav_bar .nav-links a:nth-child(2) {
+  text-decoration: solid underline;
+  text-underline-offset: 4px;
+  text-decoration-color: rgba(114, 4, 50, 0.603);
+}
+
+.nav_bar .ri-menu-3-fill {
+  color: white;
+  font-size: 20px;
+}
+
+.hero .left_div {
+  
+  width: 650px;
+  height: 350px;
+  padding: 20px 60px;
+}
+
+.hero .left_div .left_img img {
+  width:600px;
+  height: 180px;
+}
+.hero .left_div .left-text p {
+  color: rgba(255, 255, 255, 0.66);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 20px 30px;
+}
+.hero .left_div .left_btns {
+  display: inline-flex;
+  gap: 10px;
+  padding: 0 30px;
+}
+
+.hero .left_div .left_btns button {
+  width: 150px;
+  padding: 12px 20px;
+  border-radius: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  color: white;
+  padding: 10px 20px;
+}
+.ri-play-circle-fill {
+  font-size: 25px;
+}
+
+.hero .left_div .left_btns button:nth-child(1) {
+  background: linear-gradient(
+    to right,
+    #b81954 0%,
+    #b81954 15%,
+    #a83248 30%,
+    #b74736 55%,
+    #c55126 80%,
+    #c55126 100%
+  );
+
+  border: none;
+}
+
+.hero .left_div .left_btns button:nth-child(2) {
+  border: 2px solid rgb(168, 50, 72);
+  background: transparent;
+}
+
+.right_div {
+  width: 60%;
+  height: 550px;
+  position: absolute;
+  top: 10%;
+  right: 1%;
+  left: auto;
+}
+
+.right_div .scrll-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transform: rotate(-90deg);
+  position: absolute;
+  top: 30%;
+  left: 15%;
+  font-size: 15px;
+  font-weight: 300;
+  color: white;
+}
+
+.right_div .scrll-tag hr {
+  width: 50px;
+  height: 1px;
+  border: none;
+  background-color: rgb(168, 50, 72);
+}
+
+.right_img img {
+  width: 750px;
+  height: 420px;
+  position: absolute;
+  top: 6%;
+  right: 10%;
+}
+.right_div .social_icons i {
+  color: rgb(168, 50, 72);
+}
+
+.right_div .social_icons {
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  position: absolute;
+  top: 20%;
+  right: 15%;
+  font-size: 25px;
+  font-weight: 400;
+}
+
+.bottom_div {
+  width: 85%;
+  height: 200px;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  position: absolute;
+  left: 6%;
+  top: 68%;
+  background: linear-gradient(
+    to right,
+    rgb(107, 5, 48) 0%,
+    rgba(71, 16, 38, 0.921) 30%,
+    rgb(104, 2, 50) 100%
+  );
+
+  z-index: 2;
+}
+
+
+
+.bottom_div {
+    display: flex;
+    gap: 15px;
+}
+
+.video_card {
+  background-color: #35105f;
+     width: 410px;
+  height: 160px;
+    position: relative;
+ border-radius: 20px;
+    
+}
+
+.video_card img {
+    width: 100%;
+    height: 100%;
+   border-radius: 20px;
+  
+}
+
+.video_card i {
+    position: absolute;
+    bottom: 12px;
+    right: 35px;
+
+    font-size: 15px;
+    color: white;
+
+    background-color: rgba(0, 0, 0, 0.55);
+    border-radius: 50%;
+    padding: 7px;
+}
+.hero {
+  width: 100%;
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+
+  background:
+
+    /* 1. TOP-RIGHT: Purple radial glow */
+    radial-gradient(
+      ellipse 55% 75% at 100% 10%,
+      #35105f 0%,
+      #270d48 35%,
+      transparent 75%
+    ),
+    /* 2. BOTTOM-LEFT: Burgundy / pink glow */
+    radial-gradient(
+        ellipse 25% 35% at 25% 75%,
+        rgb(107, 5, 48) 0%,
+        rgb(104, 2, 45) 30%,
+        transparent 150%
+      ),
+    /* 4. LEFT: Dark vertical colour transition */
+    linear-gradient(to bottom, #1b1014 80%, #241019 90%, #350f24 100%),
+    /* 5. BASE COLOUR */ #190e16;
+}
+.game h1,
+.solid h2 {
+  font-size: 90px;
+
+  font-family: "Poppins", sans-serif;
+  letter-spacing: 5px;
+  transform: translate(1.5%, 1%) scaleX(1.6) scaleY(1.5);
+}
+.solid h2 {
+  font-size: 78px;}
+
+.game {
+  position: absolute;
+  color: rgba(212, 90, 113, 0.223);
+  top: 62%;
+  left: 14%;
+}
+
+
+.solid {
+  position: absolute;
+  transform: rotate(-90deg);
+  left : 89%;
+  bottom: 58%;
+  color: rgba(66, 50, 168, 0.2);
+}
